@@ -1249,7 +1249,7 @@ button:active, .pressable:active { transform: scale(0.95); }
 }
 /* Card sem imagem, para projetos sem captura de tela */
 .projects-grid--compact {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 32px;
 }
 @media (max-width: 1024px) {

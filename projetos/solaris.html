@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solaris | Gabriel Gomes Pimentel</title>
+  <meta name="description" content="Solaris: dispositivo IoT que mede o conforto térmico dos refúgios climáticos de Santo André e leva os dados até a gestão. Projeto do Inteli com a SEMASA." />
+  <meta name="theme-color" content="#0066cc" />
+  <link rel="canonical" href="https://gabriel-gomes-pimentel.github.io/portifolio-desenvolvedor/projetos/solaris.html" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Solaris | Gabriel Gomes Pimentel" />
+  <meta property="og:description" content="Solaris: dispositivo IoT que mede o conforto térmico dos refúgios climáticos de Santo André e leva os dados até a gestão. Projeto do Inteli com a SEMASA." />
+  <meta property="og:url" content="https://gabriel-gomes-pimentel.github.io/portifolio-desenvolvedor/projetos/solaris.html" />
+  <meta property="og:image" content="https://gabriel-gomes-pimentel.github.io/portifolio-desenvolvedor/assets/solaris-capa.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Solaris | Gabriel Gomes Pimentel" />
+  <meta name="twitter:description" content="Solaris: dispositivo IoT que mede o conforto térmico dos refúgios climáticos de Santo André e leva os dados até a gestão. Projeto do Inteli com a SEMASA." />
+  <meta name="twitter:image" content="https://gabriel-gomes-pimentel.github.io/portifolio-desenvolvedor/assets/solaris-capa.jpg" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+  <nav class="global-nav">
+    <div class="global-nav__inner">
+      <a href="../index.html#hero" class="global-nav__logo">G</a>
+      <ul class="global-nav__links">
+        <li><a href="../index.html#about">Sobre</a></li>
+        <li><a href="../index.html#projects">Projetos</a></li>
+        <li><a href="../index.html#contact">Contato</a></li>
+      </ul>
+      <button class="global-nav__toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="tile tile--light project-detail">
+    <div class="container-wide">
+
+      <a href="../index.html#projects" class="back-link reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Voltar ao portf&oacute;lio
+      </a>
+
+      <div class="detail-head">
+        <span class="project-number reveal">Projeto 04 &middot; out&ndash;dez 2026</span>
+        <h1 class="detail-title reveal delay-1">Solaris</h1>
+        <p class="project-credit reveal delay-2">
+          <img src="../assets/inteli.png" alt="Inteli, Instituto de Tecnologia e Lideran&ccedil;a" width="360" height="231" />
+          <span>Projeto acad&ecirc;mico do Inteli com a SEMASA Santo André</span>
+        </p>
+      </div>
+
+      <div class="project-image-wrap reveal" style="border-radius: var(--radius-lg); margin-top: 40px; min-height: 0;">
+        <img src="../assets/solaris-capa.jpg" alt="Protótipo do Solaris em 3D: caixa de madeira com tela, luzes e antena" class="project-image project-image--illustration" width="1600" height="900" />
+      </div>
+
+      <section class="detail-block">
+        <h2 class="detail-label reveal">Sobre o projeto</h2>
+        <p class="detail-text reveal">Solução de Internet das Coisas desenvolvida com o SEMASA, da Prefeitura de Santo André, no Módulo 4 do Inteli. Nos dias de calor extremo, a cidade conta com refúgios climáticos, como pontos de sombra e de hidratação, para proteger principalmente idosos, crianças e quem trabalha na rua. As estações meteorológicas medem o clima da cidade, mas não o que acontece dentro de cada refúgio. Sem esse dado, a gestão não sabe se o espaço está de fato protegendo as pessoas.</p>
+        <p class="detail-text reveal">Em um time de 7, construímos o Solaris. O dispositivo mede temperatura e umidade e classifica o ambiente em confortável, atenção ou grave. Quem está no local vê o resultado por telas e luzes, sem precisar de celular nem de cadastro. As leituras seguem por Wi-Fi e MQTT até o servidor, que confere a chave do aparelho e grava no banco de dados. Um painel mostra à gestão a situação e o histórico de cada refúgio e abre um chamado quando um dispositivo para de enviar dados ou tem falha no sensor. Um aplicativo complementa a solução e mostra à população o refúgio mais próximo.</p>
+        <p class="detail-text reveal">O protótipo funciona na bancada, do sensor até o painel. A próxima etapa é o teste em um refúgio real, com a validação dos limites de conforto junto ao SEMASA.</p>
+      </section>
+
+      <hr class="detail-rule" />
+
+      <section class="detail-block">
+        <h2 class="detail-label reveal">Tecnologias utilizadas</h2>
+        <div class="project-tags detail-tags reveal">
+              <span class="project-tag">ESP32</span>
+              <span class="project-tag">Arduino (C++)</span>
+              <span class="project-tag">AHT10</span>
+              <span class="project-tag">MQTT</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Supabase</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">Vite</span>
+              <span class="project-tag">RM-ODP</span>
+              <span class="project-tag">LGPD</span>
+              <span class="project-tag">Scrum</span>
+              <span class="project-tag">Git</span>
+        </div>
+      </section>
+
+      <section class="detail-block">
+        <h2 class="detail-label reveal">Minha contribui&ccedil;&atilde;o</h2>
+        <p class="detail-text reveal">Meu foco foi a arquitetura da solução. Desenhei e documentei os blocos e as ligações entre o dispositivo, o servidor, o banco de dados, o painel e o aplicativo, usei o modelo RM-ODP para organizar os pontos de vista do sistema e relacionei cada requisito à parte da arquitetura que o atende, com os limites conhecidos registrados. Também gravei os vídeos de explicação da arquitetura para o parceiro.</p>
+        <p class="detail-text reveal">No lado do negócio, escrevi a análise SWOT, a matriz de riscos e a política de privacidade com base na LGPD. Construí ainda a jornada futura e o storyboard da Dona Cida, a persona que representa quem usa o refúgio, e o guia de descarte dos componentes.</p>
+        <div class="project-tags reveal" style="margin-top: 16px;">
+          <span class="project-tag project-tag--accent">Arquitetura da solução e negócio</span>
+        </div>
+      </section>
+
+      <section class="detail-block">
+        <h2 class="detail-label reveal">Galeria</h2>
+        <div class="gallery">
+          <figure class="gallery-item reveal">
+            <img src="../assets/solaris-prototipo.jpg" alt="Foto do protótipo físico do Solaris em uma caixa de MDF, com tela, luzes e sensores" loading="lazy" width="1600" height="900" />
+            <figcaption class="gallery-caption">
+              <h3>O protótipo físico</h3>
+              <p>Um ESP32 lê o sensor de temperatura e umidade a cada 2 segundos. O resultado aparece em uma tela com os valores, em outra com um rosto que muda conforme o conforto e em três luzes, que acendem quando alguém se aproxima.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="../assets/solaris-arquitetura.jpg" alt="Diagrama de blocos da arquitetura final do Solaris, do dispositivo ao painel e ao aplicativo" loading="lazy" width="1600" height="900" />
+            <figcaption class="gallery-caption">
+              <h3>A arquitetura que eu documentei</h3>
+              <p>O diagrama mostra o caminho do dado, do sensor até quem decide. Cada aparelho tem a própria chave, o servidor valida a leitura antes de gravar, e a tela do refúgio continua funcionando mesmo sem internet.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="../assets/solaris-dashboard.jpg" alt="Painel do Solaris com mapa 3D de Santo André e a temperatura de cada refúgio, com dados simulados" loading="lazy" width="1600" height="900" />
+            <figcaption class="gallery-caption">
+              <h3>O painel da gestão</h3>
+              <p>A visão geral ordena os refúgios do mais quente para o mais fresco, para a equipe saber onde olhar primeiro. Tela real do painel, com dados simulados.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="../assets/solaris-historico.jpg" alt="Tela de histórico do painel comparando a temperatura dentro do refúgio com a da rua, com dados simulados" loading="lazy" width="1600" height="900" />
+            <figcaption class="gallery-caption">
+              <h3>O refúgio está protegendo?</h3>
+              <p>O histórico compara a temperatura de dentro com a da rua e mostra quantas horas o espaço passou do limite. É o dado que ajuda a decidir onde investir em melhorias. Tela real, com dados simulados.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="../assets/solaris-app.jpg" alt="Aplicativo do Solaris no celular, com a lista de refúgios mais próximos, com dados simulados" loading="lazy" width="1600" height="900" />
+            <figcaption class="gallery-caption">
+              <h3>O aplicativo da população</h3>
+              <p>Mostra os refúgios por distância e a condição de cada um antes de a pessoa sair de casa. A localização fica só no aparelho. Tela real, com dados simulados.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>Copyright &copy; 2026 Gabriel Gomes Pimentel. Todos os direitos reservados.</p>
+      <p><a href="../index.html#projects">Voltar aos projetos &rsaquo;</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+
+</body>
+</html>

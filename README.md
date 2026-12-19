@@ -15,7 +15,7 @@ Sou estudante de Engenharia da Computação no Inteli e curso Análise e Desenvo
 - **Safira** (Azul Linhas Aéreas): modelo de machine learning que prevê detratores de NPS antes da resposta à pesquisa.
 - **Safra Control** (ATVOS): CRM web de parceiros agrícolas, aprovado e em produção.
 - **As Aventuras de Marcielo** (Cielo): serious game web aprovado para os treinamentos da empresa.
-- **Refúgios climáticos** (SEMASA Santo André): dispositivo IoT que mede temperatura e umidade em pontos de sombra. Em andamento.
+- **Solaris** (SEMASA Santo André): solução de IoT que mede o conforto térmico dos refúgios climáticos da cidade e leva os dados até a gestão.
 - **TROP Cargo** (Inteli Júnior): plataforma de CRM e cotações para uma empresa de logística. Em andamento.
 - **JusAjuda**: integração ao banco de dados, publicação em domínio próprio e otimização de uma plataforma de acesso à justiça.
 
