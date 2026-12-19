@@ -1593,6 +1593,18 @@ footer {
   border: 1px solid var(--color-hairline);
   background: var(--color-canvas-parchment);
 }
+/* Vídeo vertical (4:5) no lugar da imagem */
+.gallery-item video {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-hairline);
+  background: var(--color-surface-black);
+}
 .gallery-caption h3 {
   font-family: var(--font-display);
   font-size: 22px;

@@ -2,3 +2,4 @@
 Thumbs.db
 .claude/
 assets/*.mp4
+!assets/solaris-video.mp4
